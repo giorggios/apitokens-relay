@@ -1,0 +1,15 @@
+{
+    "id":  "apitokens-market",
+    "name":  "APITokens Market (Zero-Log Crypto)",
+    "apiKey":  "PASTE_YOUR_SK_KEY_HERE",
+    "apiHost":  "https://v1.apitokens.market/v1",
+    "type":  "openai",
+    "models":  [
+                   "anthropic/claude-sonnet-4",
+                   "openai/gpt-4.1",
+                   "deepseek/deepseek-r1",
+                   "google/gemini-2.5-pro",
+                   "openai/gpt-oss-120b",
+                   "qwen/qwen3.8-27b"
+               ]
+}
