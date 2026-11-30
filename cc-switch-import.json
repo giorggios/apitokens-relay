@@ -1,0 +1,13 @@
+{
+    "models":  [
+                   "anthropic/claude-sonnet-4",
+                   "anthropic/claude-3.7-sonnet",
+                   "openai/gpt-4.1",
+                   "deepseek/deepseek-r1",
+                   "google/gemini-2.5-pro"
+               ],
+    "baseUrl":  "https://v1.apitokens.market",
+    "name":  "APITokens-Market",
+    "openaiBaseUrl":  "https://v1.apitokens.market/v1",
+    "apiKey":  "YOUR_SK_KEY"
+}
