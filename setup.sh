@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+read -rp "API Key (sk-...): " K; grep -v "APITOKENS_" ~/.bashrc > ~/.bashrc.tmp 2>/dev/null && mv ~/.bashrc.tmp ~/.bashrc; printf "export ANTHROPIC_BASE_URL=\"https://v1.apitokens.market\"\nexport ANTHROPIC_API_KEY=\"%s\"\nexport OPENAI_BASE_URL=\"https://v1.apitokens.market/v1\"\nexport OPENAI_API_KEY=\"%s\"\n" "$K" "$K" >> ~/.bashrc; echo "[OK] Done!"
