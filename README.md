@@ -1,15 +1,26 @@
-# APITokens Market - Claude Sonnet 4, GPT-4.1, DeepSeek R1 & Gemini 2.5 Relay (USDT / BTC)
+﻿# APITokens 算力中转站 — 高速大模型接口服务
 
-Zero-KYC, zero-log AI API gateway (Groq 83ms + OpenRouter), instant **USDT / BTC** top-ups.
+专为开发者、AI 编程助手（**Cursor / Cline / Roo Code**）及桌面客户端（**Cherry Studio / LobeChat / NextChat**）打造的高速稳定接口中转站，兼容标准接口规范，即配即用。
 
-- **Dashboard:** https://v1.apitokens.market
-- **OpenAI Base URL:** `https://v1.apitokens.market/v1`
-- **Anthropic / Claude Code Base URL:** `https://v1.apitokens.market`
-- **1-Click Windows:** `irm https://raw.githubusercontent.com/giorggios/apitokens-relay/main/setup.ps1 | iex`
-- **1-Click Linux/Mac:** `curl -fsSL https://raw.githubusercontent.com/giorggios/apitokens-relay/main/setup.sh | bash`
+## 核心优势
 
-## Live Models
-`anthropic/claude-sonnet-4`, `anthropic/claude-3.7-sonnet`, `openai/gpt-4.1`, `deepseek/deepseek-r1`, `deepseek/deepseek-chat-v3-0324`, `google/gemini-2.5-pro`, `google/gemini-2.5-flash`, `openai/gpt-oss-120b`, `qwen/qwen3.8-27b`
+* **统一接口地址**：`https://v1.apitokens.market/v1`
+* **主流工具直连**：替换接口地址和密钥即可无缝接入，无需修改代码逻辑
+* **账号一键登录**：支持通过账号快速登录获取专属密钥，免去繁琐审核
+* **按量计费无套路**：用多少算多少，无包月强制消费，余额长期有效
+* **支持加密支付自助充值**：支持通过加密支付自助到账，免去海外银行卡绑定与拒付烦恼
+* **防刷风控机制**：默认新注册初始额度为零，过滤批量白嫖脚本，保障真实付费用户的并发与稳定性
 
-## Rewards
-- **.20 Free Credit** on signup | **.50 Referral Bonus** | **+10% Bonus** on + crypto deposits
+## 客户端快速配置
+
+### 1. Cherry Studio 配置方法
+1. 打开 **设置** -> **模型服务** -> **兼容接口**
+2. **接口地址**填写：`https://v1.apitokens.market/v1`
+3. **密钥**填写你在控制台生成的有效密钥
+4. 添加可用模型标识（如 `openai/gpt-4.1`、`qwen/qwen3.5-9b`）即可开始使用
+
+### 2. Cline / Roo Code 配置方法
+1. 在插件设置中选择 **兼容接口**
+2. **基础地址**填写：`https://v1.apitokens.market/v1`
+3. **密钥**填写你的专属密钥
+4. 填入对应模型标识即可在编辑器中直接调用
