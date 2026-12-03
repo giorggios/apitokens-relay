@@ -1,0 +1,38 @@
+{
+    "gateway":  "https://v1.apitokens.market/v1",
+    "payment":  [
+                    "BTC",
+                    "USDT",
+                    "USDC",
+                    "EPay"
+                ],
+    "models":  [
+                   "gpt-4.1",
+                   "gpt-oss-120b",
+                   "qwen3.5-9b",
+                   "qwen3.8-27b"
+               ],
+    "portal":  "https://v1.apitokens.market",
+    "pools":  [
+                  {
+                      "pool":  "Pool-1-WorkBuddy",
+                      "quota":  " pre-funded (permanent)",
+                      "base_url":  "https://v1.apitokens.market/v1",
+                      "api_key":  "sk-R1Y6rwfrvzXyKVlOduPnEt0mgwSeLHZeUG1laNyYqcv0s2RU"
+                  },
+                  {
+                      "pool":  "Pool-2-AutoRouter-free-llm-router-CodeArts-agy-cli",
+                      "quota":  " pre-funded (permanent)",
+                      "base_url":  "https://v1.apitokens.market/v1",
+                      "api_key":  "sk-dGvS50bfA036hbMpo8b46NJVmr9RS69l8clsgmICqthfajzc"
+                  },
+                  {
+                      "pool":  "Pool-3-GatewayB2B-NewAPI-OneAPI-CCSwitch",
+                      "quota":  " pre-funded (permanent)",
+                      "base_url":  "https://v1.apitokens.market/v1",
+                      "api_key":  "sk-qvgCJTcetxxJC0Q3SdqgKgUoiwyYMiLMYiY5RkAzwVDbJuAJ"
+                  }
+              ],
+    "group_ratio":  0.6,
+    "updated_at":  "2026-12-03T21:51:43Z"
+}
